@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Project\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917110527_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication2\\Migrations\\20250917110527_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\services\\canvasrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\canvasrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\models\\labeltemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\labeltemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917104819_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication2\\Migrations\\20250917104819_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\controllers\\canvascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\canvascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\services\\barcoderenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\barcoderenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917103422_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication2\\Migrations\\20250917103422_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917102903_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication2\\Migrations\\20250917102903_AddJsonDataToLabelTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917102622_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication2\\Migrations\\20250917102622_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917095339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication2\\Migrations\\20250917095339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|c:\\project\\webapplication2\\webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14880F9C-9DE9-4ED9-A203-CBC66DFD5FDA}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250917110527_AddJsonDataToLabelTemplate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917110527_AddJsonDataToLabelTemplate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250917110527_AddJsonDataToLabelTemplate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917110527_AddJsonDataToLabelTemplate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250917110527_AddJsonDataToLabelTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:05:27.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250917104819_AddJsonDataToLabelTemplate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917104819_AddJsonDataToLabelTemplate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250917104819_AddJsonDataToLabelTemplate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917104819_AddJsonDataToLabelTemplate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250917104819_AddJsonDataToLabelTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:48:19.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CanvasRenderer.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Services\\CanvasRenderer.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\CanvasRenderer.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Services\\CanvasRenderer.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\CanvasRenderer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:45:09.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.json",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T16:46:41.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:46:30.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LabelTemplate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Models\\LabelTemplate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\LabelTemplate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Models\\LabelTemplate.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\LabelTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:44:55.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebApplication2\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:44:36.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250917103422_AddJsonDataToLabelTemplate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917103422_AddJsonDataToLabelTemplate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250917103422_AddJsonDataToLabelTemplate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917103422_AddJsonDataToLabelTemplate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250917103422_AddJsonDataToLabelTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:34:22.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CanvasController.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Controllers\\CanvasController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\CanvasController.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Controllers\\CanvasController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\CanvasController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:43:58.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BarcodeRenderer.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Services\\BarcodeRenderer.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\BarcodeRenderer.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Services\\BarcodeRenderer.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\BarcodeRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:45:31.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250917102622_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917102622_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250917102622_InitialCreate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917102622_InitialCreate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250917102622_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:26:22.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250917102903_AddJsonDataToLabelTemplate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917102903_AddJsonDataToLabelTemplate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250917102903_AddJsonDataToLabelTemplate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917102903_AddJsonDataToLabelTemplate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250917102903_AddJsonDataToLabelTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:29:04.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250917095339_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917095339_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20250917095339_InitialCreate.cs",
+              "ToolTip": "C:\\Project\\WebApplication2\\WebApplication2\\Migrations\\20250917095339_InitialCreate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20250917095339_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:53:39.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
